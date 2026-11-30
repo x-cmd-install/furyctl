@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 16993997,
       "digest": "sha256:231683fc295435fd4ae15b26ebf193c35aa78f62ecef274544cc504f9800118d",
-      "download_count": 33,
+      "download_count": 148,
       "created_at": "2026-11-26T14:21:39Z",
       "updated_at": "2026-11-26T14:21:41Z",
       "browser_download_url": "https://github.com/sighupio/furyctl/releases/download/v0.36.2/furyctl-linux-amd64.tar.gz"
