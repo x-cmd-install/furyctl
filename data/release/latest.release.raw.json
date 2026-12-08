@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 17415128,
       "digest": "sha256:94ea33fb8318b274948b75554724e34bc6b43c10c4a925f470f6eb47dd58c4ea",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-26T14:21:39Z",
       "updated_at": "2026-11-26T14:21:41Z",
       "browser_download_url": "https://github.com/sighupio/furyctl/releases/download/v0.36.2/furyctl-darwin-amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 16993997,
       "digest": "sha256:231683fc295435fd4ae15b26ebf193c35aa78f62ecef274544cc504f9800118d",
-      "download_count": 371,
+      "download_count": 408,
       "created_at": "2026-11-26T14:21:39Z",
       "updated_at": "2026-11-26T14:21:41Z",
       "browser_download_url": "https://github.com/sighupio/furyctl/releases/download/v0.36.2/furyctl-linux-amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 15340435,
       "digest": "sha256:13421c548bf4283082c7342adb702d123a2b67c5d9777e5aa7cd33e7a0229b73",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-26T14:21:39Z",
       "updated_at": "2026-11-26T14:21:41Z",
       "browser_download_url": "https://github.com/sighupio/furyctl/releases/download/v0.36.2/furyctl-linux-arm64.tar.gz"
