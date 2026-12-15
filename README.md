@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 190 · **Merged PRs**: 518 · **Open PRs**: 7 · **Closed issues**: 228 · **Open issues**: 14 · **Commits**: 1875
+- **Releases**: 190 · **Merged PRs**: 518 · **Open PRs**: 9 · **Closed issues**: 228 · **Open issues**: 14 · **Commits**: 1875
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 4 | 5 | 3 | 0 | 2 | 7 |
-| last60d | 2026-10-15 | 11 | 18 | 5 | 1 | 2 | 29 |
-| 90d | 2026-09-15 | 16 | 61 | 5 | 1 | 2 | 80 |
-| last180d | 2026-06-17 | 26 | 134 | 5 | 10 | 4 | 202 |
-| 360d | 2025-12-19 | 39 | 155 | 5 | 15 | 4 | 310 |
-| last720d | 2024-12-24 | 68 | 212 | 7 | 26 | 7 | 595 |
+| 30d | 2026-11-15 | 4 | 5 | 5 | 0 | 2 | 7 |
+| last60d | 2026-10-16 | 11 | 17 | 7 | 1 | 2 | 29 |
+| 90d | 2026-09-16 | 16 | 61 | 7 | 1 | 2 | 80 |
+| last180d | 2026-06-18 | 26 | 132 | 7 | 10 | 4 | 202 |
+| 360d | 2025-12-20 | 39 | 155 | 7 | 15 | 4 | 310 |
+| last720d | 2024-12-25 | 67 | 212 | 9 | 26 | 7 | 591 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for furyctl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:53:12Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:30:55Z._
