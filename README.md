@@ -14,11 +14,11 @@ x install furyctl
 
 ## Code insight
 
-Total: **122,998** lines of code across **1421** files in the top 5 languages.
+Total: **123,403** lines of code across **1423** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 55,803 | 4,807 | 13,153 | 432 |
+| Go | 56,208 | 4,845 | 13,255 | 434 |
 | Json | 25,785 | 0 | 47 | 19 |
 | Pan | 25,211 | 3,660 | 5,034 | 744 |
 | Yaml | 8,934 | 2,063 | 223 | 128 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.36.3` (2026-12-09)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-28
 - **Assets in release**: 5
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 190 · **Merged PRs**: 521 · **Open PRs**: 11 · **Closed issues**: 228 · **Open issues**: 16 · **Commits**: 1883
+- **Releases**: 190 · **Merged PRs**: 523 · **Open PRs**: 10 · **Closed issues**: 230 · **Open issues**: 14 · **Commits**: 1893
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 5 | 7 | 0 | 4 | 5 |
-| last60d | 2026-10-29 | 4 | 15 | 9 | 1 | 4 | 25 |
-| 90d | 2026-09-29 | 15 | 37 | 9 | 1 | 4 | 39 |
-| last180d | 2026-07-01 | 23 | 124 | 9 | 10 | 6 | 204 |
-| 360d | 2026-01-02 | 39 | 158 | 9 | 15 | 6 | 315 |
-| last720d | 2025-01-07 | 67 | 215 | 11 | 26 | 9 | 599 |
+| 30d | 2026-11-29 | 2 | 7 | 6 | 2 | 2 | 12 |
+| last60d | 2026-10-30 | 4 | 15 | 8 | 3 | 2 | 33 |
+| 90d | 2026-09-30 | 15 | 39 | 8 | 3 | 2 | 47 |
+| last180d | 2026-07-02 | 23 | 125 | 8 | 11 | 4 | 212 |
+| 360d | 2026-01-03 | 39 | 160 | 8 | 17 | 4 | 323 |
+| last720d | 2025-01-08 | 67 | 217 | 10 | 28 | 7 | 609 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for furyctl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:20:36Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:50:24Z._
