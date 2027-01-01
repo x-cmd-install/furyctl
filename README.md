@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 9 | 5 | 2 | 2 | 37 |
-| last60d | 2026-11-01 | 4 | 18 | 7 | 3 | 2 | 58 |
-| 90d | 2026-10-02 | 14 | 41 | 7 | 3 | 2 | 72 |
-| last180d | 2026-07-04 | 23 | 126 | 7 | 11 | 4 | 237 |
-| 360d | 2026-01-05 | 39 | 163 | 7 | 17 | 4 | 348 |
-| last720d | 2025-01-10 | 67 | 220 | 8 | 29 | 6 | 637 |
+| 30d | 2026-12-02 | 1 | 8 | 5 | 2 | 2 | 37 |
+| last60d | 2026-11-02 | 4 | 17 | 7 | 3 | 2 | 58 |
+| 90d | 2026-10-03 | 13 | 41 | 7 | 3 | 2 | 72 |
+| last180d | 2026-07-05 | 23 | 126 | 7 | 11 | 4 | 237 |
+| 360d | 2026-01-06 | 39 | 163 | 7 | 17 | 4 | 348 |
+| last720d | 2025-01-11 | 67 | 220 | 8 | 29 | 6 | 637 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for furyctl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:15:35Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:52:56Z._
